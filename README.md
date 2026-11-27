@@ -1,4 +1,4 @@
-# Charlie | Mobitri
+# Mobitri
 
 I build web tools, streaming sites, and interactive archives. My work includes PHP applications for shared hosting, browser interfaces designed for iPad, and documentary and technical reference sites.
 
